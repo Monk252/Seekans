@@ -1,15 +1,25 @@
 # Game settings
 width = 1000
 height = 600
+ground = height//3*2
 btn_width = 200
 btn_height = 70
 border_thkns = 2
 btn_color = "white"
+quit_btn_color = "white"
 state = "menu"
-caption = "Seekans 1.0.0"
+caption = "Seekans 1.0.1"
 title = "SEEKANS"
 start_txt = "START"
 border_color = "black"
 fps = 60
 font = "assets/font/FixedsysTTF.otf"
-versiontxt = "v1.0.0"
+versiontxt = "v1.0.1"
+ground_color = "green"
+quit_txt = "QUIT GAME"
+coin_x = 0
+coin_y = ground-20
+coin_width = 20
+coin_color = "yellow"
+coin_collected = False
+coin_sound = "assets/sounds/ding.mp3"
