@@ -1,0 +1,14 @@
+.venv/
+venv/
+env/
+.idea/
+*.iml
+__pycache__/
+*.pyc
+*.pyo
+build/
+dist/
+*.spec
+*.exe
+.DS_Store
+Thumbs.db
